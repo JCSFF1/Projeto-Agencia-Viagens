@@ -1,0 +1,132 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 47px 0 178px 42px;
+}
+
+header a {
+    color: #17233D;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.875px;
+    margin-right: 36px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+header button {
+    width: 124px;
+    height: 51px;
+    border-radius: 6px;
+    border: 1px solid #4CB538;
+    background: #6FBF44;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+img {
+    width: 595.178px;
+    height: 500.005px;
+    margin-left: 121px;
+    display: inline-block;
+}
+
+section {
+    display: inline-block;
+    margin-left: 96.83px;
+}
+
+section h1 {
+    color: #161A49;
+    font-size: 62px;
+    font-weight: 700;
+    line-height: 82px;
+    letter-spacing: 0.596px;
+    width: 582px;
+}
+
+section p {
+    color: #4B505A;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    width: 493px;
+    margin: 47px 0 55px;
+}
+
+section a {
+    color: #6FBF44;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 1px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 900px) {
+    header {
+        margin: 0;
+    }
+    
+    header a {
+    display: none;
+    }
+
+    header button {
+    width: 91px;
+    height: 31px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    margin: 17px 15px 76px 284px;
+    }
+
+    main {
+        display: flex;
+        flex-direction: column-reverse;
+    }
+
+    img {
+    width: 312px;
+    height: 288px;
+    margin: 59px 39px 23px 39px;
+    }
+
+    section {
+    display: block;
+    margin: 0px;
+    }
+
+    section h1 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 30px;
+    width: 278px;
+    margin: 0 55px 29px 57px;
+    }
+
+    section p {
+    text-align: center;
+    font-size: 18px;
+    width: 304px;
+    margin: 0 43px 26px;
+    }
+
+    section a {
+    margin: 0 139px;
+    }
+}
